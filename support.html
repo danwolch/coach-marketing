@@ -43,9 +43,12 @@
       padding-right:max(20px, env(safe-area-inset-right));
     }
     .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
+    @media (max-width:939px){
+      .nav{padding-left:max(20px, env(safe-area-inset-left));padding-right:max(20px, env(safe-area-inset-right))}
+    }
     .brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}
     .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
-    main{padding:40px 0 60px}
+    main{padding:40px max(20px, env(safe-area-inset-right)) 60px max(20px, env(safe-area-inset-left))}
     h1{font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 8px}
     h2{margin-top:30px;font-size:1.1rem}
     p,li{color:var(--text)}
