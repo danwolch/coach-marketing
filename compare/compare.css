@@ -245,44 +245,13 @@ table.cmp td strong { color: var(--text); }
 table.cmp .yes { color: var(--accent-2); font-weight: 600; }
 table.cmp .no { color: var(--muted); }
 
-/* Phones: three-column tables tighten up to fit; four-column tables stack */
+/* Phones: three-column tables tighten up to fit the screen; four-column
+   tables (.cmp-wide) keep their width and scroll sideways inside the box */
 @media (max-width: 600px) {
-  table.cmp { min-width: 0; font-size: 14px; }
-  table.cmp th, table.cmp td { padding: 10px; }
-  table.cmp thead th { white-space: normal; font-size: 11.5px; }
-  table.cmp tbody th { width: 26%; font-size: 13.5px; }
-
-  table.cmp-wide, table.cmp-wide tbody, table.cmp-wide tr,
-  table.cmp-wide tbody th, table.cmp-wide td { display: block; width: auto; }
-  table.cmp-wide thead {
-    position: absolute;
-    width: 1px; height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-  table.cmp-wide tbody th {
-    background: var(--surface);
-    font-size: 14.5px;
-    padding: 10px 14px;
-  }
-  table.cmp-wide td {
-    display: grid;
-    grid-template-columns: 84px minmax(0, 1fr);
-    gap: 12px;
-    padding: 10px 14px;
-  }
-  table.cmp-wide td::before {
-    content: attr(data-label);
-    font-size: 11.5px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    line-height: 1.9;
-    color: var(--muted);
-  }
-  table.cmp-wide td:last-child::before { color: var(--accent-2); }
-  table.cmp-wide tr:last-child th,
-  table.cmp-wide tr:last-child td:not(:last-child) { border-bottom: 1px solid var(--border); }
+  table.cmp:not(.cmp-wide) { min-width: 0; font-size: 14px; }
+  table.cmp:not(.cmp-wide) th, table.cmp:not(.cmp-wide) td { padding: 10px; }
+  table.cmp:not(.cmp-wide) thead th { white-space: normal; font-size: 11.5px; }
+  table.cmp:not(.cmp-wide) tbody th { width: 26%; font-size: 13.5px; }
 }
 
 /* Callout */
