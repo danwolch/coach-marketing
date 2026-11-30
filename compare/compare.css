@@ -149,7 +149,8 @@ nav {
 .toc a:hover { color: var(--text); }
 .toc a.active { color: var(--accent-2); font-weight: 700; }
 @media (max-width: 900px) {
-  .layout { grid-template-columns: 1fr; }
+  /* minmax(0, …) so the table's min-width can't stretch the page past the viewport */
+  .layout, .layout.layout-single { grid-template-columns: minmax(0, 1fr); }
   .toc { display: none; }
 }
 
@@ -243,6 +244,15 @@ table.cmp td { color: var(--muted); }
 table.cmp td strong { color: var(--text); }
 table.cmp .yes { color: var(--accent-2); font-weight: 600; }
 table.cmp .no { color: var(--muted); }
+
+/* Phones: three-column tables tighten up to fit the screen; four-column
+   tables (.cmp-wide) keep their width and scroll sideways inside the box */
+@media (max-width: 600px) {
+  table.cmp:not(.cmp-wide) { min-width: 0; font-size: 14px; }
+  table.cmp:not(.cmp-wide) th, table.cmp:not(.cmp-wide) td { padding: 10px; }
+  table.cmp:not(.cmp-wide) thead th { white-space: normal; font-size: 11.5px; }
+  table.cmp:not(.cmp-wide) tbody th { width: 26%; font-size: 13.5px; }
+}
 
 /* Callout */
 .callout {
