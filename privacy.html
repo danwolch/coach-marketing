@@ -68,6 +68,11 @@
     ol li{margin-bottom:8px}
     footer{padding:20px 0;color:var(--muted);border-top:1px solid var(--border);text-align:center}
     .small{font-size:.95rem}
+    .summary{background:var(--surface);border-radius:12px;padding:4px 20px 8px;margin:20px 0}
+    table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:.95rem}
+    th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border)}
+    th{font-weight:700}
+    @media (max-width:600px){table{font-size:.88rem}th,td{padding:6px}}
   </style>
 </head>
 <body>
@@ -85,326 +90,242 @@
 
   <main>
     <div class="container card">
-      <p class="muted">Effective Date: November 25, 2025 • Last Updated: December 6, 2026</p>
+      <p class="muted">Effective Date: November 25, 2025 • Last Updated: December 7, 2026</p>
       <h1>Work Coach Privacy Policy</h1>
-      <p>Work Coach ("Work Coach," "we," "us," or "our") provides AI-powered career and leadership coaching services. This Privacy Policy explains how we collect, use, disclose, and protect information when you use our website (work.coach), platform, and services (collectively, the "Services"). By using our Services, you acknowledge that you have read and understood this Privacy Policy and agree to our collection, use, and disclosure of your information as described herein.</p>
-      <p>Definition: Throughout this Privacy Policy, "Professional Development" or "Development" means improving your work-related skills and effectiveness through feedback and coaching provided by our Services.</p>
-      <p>If you use Work Coach as a coach, Section 20 sets out our specific commitments about your coaching material and your clients' information.</p>
+      <p>Work Coach, LLC ("Work Coach," "we," "us" or "our") makes tools that help professionals get better at their work, mostly by recording and analyzing their meetings and practice sessions, and that help coaches support their clients. This Privacy Policy explains what information we collect, what we do with it, who can see it, how long we keep it and the choices you have. It covers our website (work.coach), our web, Mac and mobile apps, and our related services (together, the "Services").</p>
+      <p>Our <a href="/terms">Terms of Service</a> explain your ownership of what you put into Work Coach. This policy explains how we handle it.</p>
 
-      <h2>1. Information We Collect</h2>
-      <h3>1.1 Information You Provide Directly</h3>
-      <p><strong>Account Information</strong></p>
-      <ul>
-        <li>Name, email address, job title, role</li>
-        <li>Company/organization affiliation</li>
-      </ul>
-      <p><strong>Development Information</strong></p>
-      <ul>
-        <li>Development goals and focus areas</li>
-        <li>Optional context documents (managers, performance reviews)</li>
-        <li>Selection of feedback providers</li>
-        <li>Coaching conversation content</li>
-      </ul>
-      <p><strong>Feedback Provider Information</strong></p>
-      <ul>
-        <li>Name and email address</li>
-        <li>Relationship to feedback recipient</li>
-        <li>Feedback content (via voice or text)</li>
-        <li>Voice recordings and transcripts</li>
-      </ul>
+      <div class="summary">
+        <h2>The short version</h2>
+        <ul>
+          <li><strong>Your meetings are yours.</strong> We use them only to coach you, and share them only with a coach you choose.</li>
+          <li><strong>Meeting audio stays on your Mac.</strong> We send it to a transcription provider to turn it into text, and we don't keep it on our servers. Your Mac deletes recordings after 30 days.</li>
+          <li><strong>We don't train AI on your information,</strong> and the AI providers we use aren't allowed to either.</li>
+          <li><strong>We don't sell your information,</strong> and we never show it to your employer.</li>
+          <li><strong>Our staff look at your content only when they need to:</strong> to fix a problem, improve how Work Coach works for you, or keep the service safe and lawful.</li>
+          <li><strong>The people you meet with are recorded too.</strong> Section 3 explains what we hold about them, and you are responsible for getting their consent where the law requires it.</li>
+          <li><strong>You can delete any meeting, or your whole account,</strong> at any time.</li>
+        </ul>
+      </div>
 
-      <h3>1.2 Information Collected Automatically</h3>
-      <p><strong>Usage Information</strong></p>
+      <h2>1. Your Meetings</h2>
+      <p>This section covers meetings you record with Work Coach, and meetings you bring in from elsewhere.</p>
+
+      <h3>1.1 Recording</h3>
       <ul>
-        <li>IP address and device information</li>
-        <li>Browser type and settings</li>
-        <li>Date, time, and duration of visits</li>
-        <li>Pages viewed and features used</li>
-        <li>Referring and exit pages</li>
-      </ul>
-      <p><strong>Cookies and Analytics</strong></p>
-      <ul>
-        <li>Analytics data (PostHog)</li>
-        <li>Session recordings (with sensitive content obscured)</li>
+        <li>When you record a meeting with the Mac app, it captures your microphone and your computer's audio. That means it captures everyone you hear on the call, not only you.</li>
+        <li>The audio file is saved on your Mac. Work Coach deletes recordings from your Mac automatically after 30 days, and you can delete them sooner.</li>
+        <li>While you record, the app sends the audio in short pieces through our servers to a transcription provider (Section 8.3), which turns it into text. We don't store the audio on our servers. The exception is a meeting you choose to share with your coach (Section 5).</li>
       </ul>
 
-      <h3>1.3 Information from Third Parties</h3>
-      <p>We may receive information about you from:</p>
+      <h3>1.2 Transcripts and analysis</h3>
+      <p>We store on our servers, in your account:</p>
       <ul>
-        <li>Feedback providers you select</li>
-        <li>Third-party authentication services</li>
-        <li>Business partners and service providers</li>
+        <li>the transcript, separated by speaker ("Me," "Speaker 1" and so on), and any names you give the speakers;</li>
+        <li>the meeting's title, time and participants;</li>
+        <li>what Work Coach produces from it: summaries, chapters, coaching insights, follow-ups and to-dos; and</li>
+        <li>short audio clips of moments you choose, which we send to an AI provider to give feedback on how you sounded (pace, tone, filler words). These clips aren't kept after the feedback is produced.</li>
+      </ul>
+      <p>Work Coach tells speakers apart within one meeting. It doesn't create voiceprints, and it doesn't use anyone's voice to identify them.</p>
+
+      <h3>1.3 Live coaching</h3>
+      <p>If you turn on live coaching, the transcript is sent to our AI providers during the meeting so they can suggest what to say or ask. The suggestions are saved with the meeting.</p>
+
+      <h3>1.4 Your calendar</h3>
+      <p>If you connect a Google calendar, we read your upcoming events (title, time, description, video link and attendees' names and email addresses) so we can name your meetings, recognize who you're meeting with and help you prepare. We only read your calendar; we never change it. You can disconnect it at any time in Settings.</p>
+
+      <h3>1.5 Meetings you bring in</h3>
+      <p>You can paste in a transcript from another tool, or import your notes from Granola using an API key you provide. We store what you bring in and treat it like a meeting you recorded.</p>
+
+      <h2>2. Practice, Coaching and Your Profile</h2>
+      <ul>
+        <li><strong>Practice sessions.</strong> When you practice a conversation or a pitch with an AI partner, we process your voice to run the session and analyze it, and we store the transcript and feedback.</li>
+        <li><strong>Coaching chat.</strong> We store your conversations with the AI coach.</li>
+        <li><strong>Your profile and coaching memory.</strong> We keep a profile of your role, goals and background that you can view and edit. Work Coach also keeps a running summary of what it learns about you from your meetings and conversations, so its coaching stays consistent. It's part of your account and is deleted with it.</li>
+        <li><strong>Documents.</strong> We store documents you upload, such as a resume or a job description, and our analysis of them. To analyze a job or company, we may search the public web.</li>
+        <li><strong>Profile research when you sign up.</strong> To set up your profile, we look up your name, email and employer with profile data providers (People Data Labs and EnrichLayer) and search the public web for news about your company. You can review and edit the result.</li>
       </ul>
 
-      <h2>2. How We Use Your Information</h2>
-      <h3>2.1 Primary Uses</h3>
-      <p>We use your information to:</p>
+      <h2>3. Other People in Your Meetings</h2>
+      <p>Most meetings include people who don't use Work Coach. This section is about them.</p>
+      <h3>3.1 What we hold about them</h3>
       <ul>
-        <li>Provide and operate the Services</li>
-        <li>Conduct AI-powered feedback interviews</li>
-        <li>Generate 360 feedback reports and Development insights</li>
-        <li>Facilitate communication between users and feedback providers</li>
-        <li>Process payments and maintain accounts</li>
+        <li>What they said, in the transcript, and their voice in the audio on the user's Mac (Section 1.1).</li>
+        <li>Their name and email address, from calendar invitations or from what the user enters.</li>
+        <li>A "People" page for each person the user meets with regularly. It holds AI-written notes on how the user and that person work together: for example, what the person tends to care about in meetings. The notes come only from the user's own meetings, and only the user can see them. The user can edit or delete them.</li>
+      </ul>
+      <p>We use this information only to coach the user who recorded the meeting. We don't combine one user's notes about a person with another user's, we don't contact people because they appear in a meeting, and we don't build a profile of anyone across accounts.</p>
+      <h3>3.2 Consent</h3>
+      <p>Work Coach doesn't notify other participants that a meeting is being recorded. The user who records is responsible for telling them and getting their consent where the law requires it. Some places, including Massachusetts, require everyone's consent.</p>
+      <h3>3.3 If you were in a meeting</h3>
+      <p>If you think a Work Coach user recorded you and you want information about you corrected or deleted, ask that person, or write to us at <a href="mailto:support@work.coach">support@work.coach</a>. We will help, and we will honor the rights the law gives you.</p>
+
+      <h2>4. 360 Feedback</h2>
+      <p>You can ask colleagues ("feedback providers") to give you feedback through Work Coach, usually in a short voice interview with our AI.</p>
+      <ul>
+        <li><strong>What we collect from feedback providers:</strong> their name, email address and relationship to you, and their feedback, including voice recordings and transcripts.</li>
+        <li><strong>What you see:</strong> a report that combines everyone's feedback, with select quotes. Your manager's feedback is attributed to them by default. Other feedback is shown without names, on a best-efforts basis; we can't guarantee that no one could work out who said what.</li>
+        <li><strong>Thresholds:</strong> a report needs at least 3 feedback providers, and a category-specific insight needs at least 3 responses.</li>
+        <li><strong>Feedback providers' choices:</strong> they can add to their feedback before the report is generated, create an account to manage several requests, and, in exceptional cases, ask us to delete their feedback before the report is final.</li>
+        <li><strong>Voice recordings</strong> from feedback interviews are deleted within 90 days, which leaves time to resolve problems while the report is put together.</li>
       </ul>
 
-      <h3>2.2 Service Improvement</h3>
-      <p>We analyze aggregated, de-identified data to:</p>
+      <h2>5. Coaches and Their Clients</h2>
+      <p>This section applies if you use Work Coach as a coach, or if you work with a coach through Work Coach. Where it differs from the rest of this policy, this section governs.</p>
+
+      <h3>5.1 What clients share</h3>
       <ul>
-        <li>Improve our AI interview techniques</li>
-        <li>Enhance feedback synthesis quality</li>
-        <li>Develop new features and services</li>
-        <li>Conduct research on Professional Development</li>
+        <li>A client chooses which meetings and practice sessions to share with their coach, and can add a note. The coach sees only what's shared, plus Work Coach's brief on it.</li>
+        <li>If a client shares a recorded meeting, we upload its audio so the coach can listen. That audio is deleted from our servers after 30 days, or sooner if the client stops sharing it.</li>
+        <li>A client can stop sharing any item, or end their link with their coach, at any time. The coach then loses access to it, along with the briefs written from it.</li>
+        <li>We never show a client's information to other coaches, to other clients or to the client's employer.</li>
       </ul>
 
-      <h3>2.3 AI and Machine Learning</h3>
-      <p><strong>What We Do:</strong></p>
-      <ul>
-        <li>Use AI to conduct voice interviews</li>
-        <li>Analyze feedback patterns and themes</li>
-        <li>Generate personalized Development insights</li>
-        <li>Improve our interview questions and synthesis</li>
-      </ul>
-      <p><strong>What We Don't Do:</strong></p>
-      <ul>
-        <li>Train third-party AI models (OpenAI, Anthropic) with your data</li>
-        <li>Use your personal feedback for other users</li>
-        <li>Create identifiable profiles for non-service purposes</li>
-      </ul>
-
-      <h3>2.4 Communications</h3>
-      <p>We may use your information to:</p>
-      <ul>
-        <li>Send service-related notifications</li>
-        <li>Respond to inquiries and support requests</li>
-        <li>Provide updates about new features (with consent)</li>
-        <li>Send marketing communications (with opt-out options)</li>
-      </ul>
-
-      <h2>3. How We Share Information</h2>
-      <h3>3.1 With Organizations</h3>
-      <p>We do not share information with organizations (your employer, for example):</p>
-      <p>They cannot see:</p>
-      <ul>
-        <li>Individual feedback content</li>
-        <li>Your Development report</li>
-        <li>Coaching conversations</li>
-        <li>Specific feedback from providers</li>
-      </ul>
-
-      <h3>3.2 With Service Providers</h3>
-      <p>We share information with third-party service providers who help us operate our Services:</p>
-      <ul>
-        <li>Cloud infrastructure providers</li>
-        <li>Communication services (email, SMS)</li>
-        <li>Payment processors</li>
-        <li>Analytics providers</li>
-        <li>AI/ML services</li>
-      </ul>
-      <p>All service providers are contractually bound to protect your information and use it only as directed by us.</p>
-
-      <h3>3.3 With Feedback Recipients</h3>
-      <p>Feedback providers should understand:</p>
-      <ul>
-        <li>Their feedback contributes to synthesized insights</li>
-        <li>Select quotes may be included for authenticity</li>
-        <li>Manager feedback is attributed by default</li>
-        <li>Other feedback is presented anonymously (solely on a "best efforts" basis; we cannot guarantee complete anonymity)</li>
-      </ul>
-
-      <h3>3.4 Legal Requirements</h3>
-      <p>We may disclose information when required by law or to:</p>
-      <ul>
-        <li>Comply with legal process</li>
-        <li>Protect rights, property, or safety</li>
-        <li>Enforce our <a href="/terms">Terms of Service</a></li>
-        <li>Respond to government requests</li>
-      </ul>
-
-      <h3>3.5 Business Transfers</h3>
-      <p>In the event of a merger, acquisition, or sale of assets, your information may be transferred to the acquiring entity.</p>
-
-      <h3>3.6 With Your Consent</h3>
-      <p>We may share information for any other purpose with your explicit consent.</p>
-
-      <h2>4. Data Retention</h2>
-      <p><strong>Voice Recordings:</strong> Deleted within 90 days of processing. This window allows for issue resolution throughout the entire 360 feedback process, including collection, synthesis, and report delivery.</p>
-      <p><strong>Transcripts and Reports:</strong> Retained while your account is active and for a reasonable period thereafter.</p>
-      <p><strong>Account Information:</strong> Retained until you request deletion or account is inactive for 24 months. This retention period enables long-term Development tracking and year-over-year progress comparison.</p>
-      <p><strong>Aggregated Data:</strong> May be retained indefinitely in de-identified form.</p>
-
-      <h2>5. Data Security</h2>
-      <p>We implement administrative, technical, and physical safeguards designed to protect your information, including:</p>
-      <ul>
-        <li>Encryption in transit</li>
-        <li>Encryption at rest</li>
-        <li>Access controls and authentication</li>
-        <li>Regular security assessments</li>
-        <li>Employee training and confidentiality agreements</li>
-      </ul>
-      <p>However, no method of transmission or storage is 100% secure. We cannot guarantee absolute security of your information.</p>
-
-      <h2>6. Your Rights and Choices</h2>
-      <h3>6.1 Access and Portability</h3>
-      <p>You may request:</p>
-      <ul>
-        <li>Access to your personal information</li>
-        <li>A copy of your 360 reports and insights</li>
-        <li>Export of your Development data</li>
-      </ul>
-
-      <h3>6.2 Correction and Deletion</h3>
-      <p>You may:</p>
-      <ul>
-        <li>Update your account information</li>
-        <li>Request correction of inaccuracies</li>
-        <li>Request deletion of your account and data</li>
-      </ul>
-      <p>Note: Some information may be retained for legal or legitimate business purposes.</p>
-
-      <h3>6.3 Communication Preferences</h3>
-      <p>You may:</p>
-      <ul>
-        <li>Opt-out of marketing emails</li>
-        <li>Adjust notification settings</li>
-        <li>Unsubscribe from non-essential communications</li>
-      </ul>
-
-      <h3>6.4 Feedback Provider Rights</h3>
-      <p>Feedback providers may:</p>
-      <ul>
-        <li>Supplement feedback before report generation</li>
-        <li>Create an account to manage multiple feedback requests</li>
-        <li>Contact us to request deletion before report finalization (exceptional cases)</li>
-      </ul>
-
-      <h2>7. California Privacy Rights</h2>
-      <p>California residents have additional rights under the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA):</p>
-      <ul>
-        <li><strong>Right to Know:</strong> You may request information about the personal information we collect, use, and disclose.</li>
-        <li><strong>Right to Delete:</strong> You may request deletion of your personal information, subject to certain exceptions.</li>
-        <li><strong>Right to Opt-Out:</strong> You may opt-out of the "sale" of personal information. Note: We do not sell personal information.</li>
-        <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your privacy rights.</li>
-      </ul>
-      <p>To exercise these rights, contact <a href="mailto:support@work.coach">support@work.coach</a>.</p>
-
-      <h2>8. Washington Privacy Rights</h2>
-      <p>Washington residents have rights under the My Health My Data Act. While Work Coach is not a health service, we acknowledge that feedback may touch on well-being topics. We:</p>
-      <ul>
-        <li>Do not sell health-related data</li>
-        <li>Will delete such information upon request</li>
-        <li>Obtain consent for processing any health-related information</li>
-      </ul>
-
-      <h2>9. International Data Transfers</h2>
-      <p>Work Coach is based in the United States and processes data on US servers. If you use our Services from outside the US, you consent to the transfer of your information to the US. We implement appropriate safeguards for international transfers, including standard contractual clauses where applicable.</p>
-
-      <h2>10. Children's Privacy</h2>
-      <p>Our Services are not intended for individuals under 18 years of age. We do not knowingly collect personal information from children under 18. If we learn we have collected information from a child under 18, we will delete it promptly.</p>
-
-      <h2>11. Special Information Regarding Sensitive Data</h2>
-      <p>Our AI coach focuses on workplace behaviors and performance. While personal characteristics may naturally arise in conversation, our system is designed to synthesize feedback around professional capabilities and growth areas. We do not intentionally collect special categories of personal information (race or ethnic origin, sex life or sexual orientation, criminal records, religion, political opinions, trade union membership, genetic/biometric data used for identification purposes, health conditions, etc.), and instruct users to focus on professional contexts.</p>
-
-      <h2>12. Data Ownership and Portability</h2>
-      <p><strong>Individual Development Data:</strong> You retain access to your reports and insights regardless of employment status. Your Development journey belongs to you.</p>
-      <p><strong>Data Portability:</strong> You may export your Development reports and insights at any time.</p>
-
-      <h2>13. Automated Decision-Making</h2>
-      <p>We use AI to analyze feedback and generate insights. These are recommendations for Professional Development, not automated decisions about you. All AI-generated content should be reviewed with human judgment and is not intended as the sole basis for employment decisions.</p>
-
-      <h2>14. Session Recording Disclosure</h2>
-      <p>We use analytics tools including session recording to improve our Services and debug issues. Session recordings automatically obscure:</p>
-      <ul>
-        <li>Feedback content and conversations</li>
-        <li>AI coach responses</li>
-        <li>Development reports and insights</li>
-      </ul>
-      <p>Recordings are retained for 90 days and accessible only to our technical team.</p>
-
-      <h2>15. Privacy Protection Thresholds</h2>
-      <p>To protect individual privacy:</p>
-      <ul>
-        <li>Minimum 3 feedback providers required to generate a report</li>
-        <li>Minimum 3 responses per category for category-specific insights</li>
-        <li>Minimum 5 participants for organizational aggregated insights</li>
-      </ul>
-
-      <h2>16. How to Contact Us</h2>
-      <p>For privacy-related questions or to exercise your rights:</p>
-      <ul>
-        <li>Email: <a href="mailto:support@work.coach">support@work.coach</a></li>
-        <li>Support: <a href="mailto:support@work.coach">support@work.coach</a></li>
-      </ul>
-      <p>Response time: We will acknowledge requests within 30 days and respond substantively within 45 days, with possible extension if needed.</p>
-
-      <h2>17. Changes to This Privacy Policy</h2>
-      <p>We may update this Privacy Policy from time to time. We will notify you of material changes by:</p>
-      <ul>
-        <li>Posting the updated policy on our website</li>
-        <li>Sending notice to your registered email</li>
-        <li>Displaying a notice in the platform</li>
-      </ul>
-      <p>Your continued use after changes constitutes acceptance of the updated policy.</p>
-
-      <h2>18. Legal Basis for Processing (for EEA Users)</h2>
-      <p>We process personal data based on:</p>
-      <ul>
-        <li>Consent: For marketing and optional features</li>
-        <li>Contract: To provide Services you've requested</li>
-        <li>Legitimate Interests: For service improvement and security</li>
-        <li>Legal Obligations: When required by law</li>
-      </ul>
-      <h2>19. Google User Data Disclosure</h2>
-      <p>Work Coach's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-      <p>Specifically:</p>
-      <ul>
-        <li>We only use Google user data (such as name, email address, and profile picture obtained through Google Sign-In) to provide and improve Work Coach's Services as described in this Privacy Policy.</li>
-        <li>We do not use Google user data for serving advertisements.</li>
-        <li>We do not sell Google user data to third parties.</li>
-        <li>We do not use Google user data for purposes unrelated to providing or improving Work Coach's Services.</li>
-        <li>Human access to Google user data is limited to what is necessary for security purposes, to comply with applicable law, or to provide and improve our Services, and only with the user's affirmative consent.</li>
-      </ul>
-
-      <h2>20. Commitments to Coaches</h2>
-      <p>This section applies if you use Work Coach as a coach: clients link with you and share their meetings and practice sessions with you, and you may upload your own coaching material. Where this section differs from the rest of this Privacy Policy, this section governs for coaches and their clients.</p>
-
-      <h3>20.1 Your Coaching Material Is Yours</h3>
-      <p>"Coaching Material" means the curriculum, frameworks, methods, documents, files, notes, and other content you upload or enter as a coach, including on your Coach Method page.</p>
+      <h3>5.2 Your Coaching Material is yours</h3>
+      <p>"Coaching Material" means the curriculum, frameworks, methods, documents, files, notes and other content you upload or enter as a coach, including on your Coach Method page.</p>
       <ul>
         <li>Your Coaching Material remains your property. Work Coach claims no ownership of it, and you keep all of your intellectual property rights in it.</li>
         <li>We use your Coaching Material only to provide coaching to your own clients through the Services.</li>
-        <li>We never share your Coaching Material with other coaches, with clients who are not yours, or with any other Work Coach user, and we never use it to coach anyone else's clients.</li>
-        <li>We do not sell, license, or publish your Coaching Material. Our service providers process it only on our behalf to provide the Services, as described in Section 3.2.</li>
+        <li>We never share your Coaching Material with other coaches, with clients who are not yours or with any other Work Coach user, and we never use it to coach anyone else's clients.</li>
+        <li>We do not sell, license or publish your Coaching Material.</li>
       </ul>
 
-      <h3>20.2 Who at Work Coach Can See It</h3>
-      <p>Work Coach staff may view your Coaching Material only to debug problems and to improve how the Services use your material for you. Access is limited to staff who need it for those purposes.</p>
-
-      <h3>20.3 No AI Training</h3>
+      <h3>5.3 Your clients stay yours</h3>
       <ul>
-        <li>We do not use your Coaching Material, or the meetings, recordings, transcripts, and practice sessions your clients share with you, to train AI models, whether ours or a third party's.</li>
-        <li>Our AI providers process this content only to produce results for you and your clients, and are not permitted to use it to train their models.</li>
-      </ul>
-
-      <h3>20.4 Your Clients' Information</h3>
-      <ul>
-        <li>You see only what a client chooses to share with you. A client can stop sharing any item, or end their link with you, at any time, and you then lose access to it.</li>
-        <li>We never show a client's information to other coaches, to other clients, or to the client's employer.</li>
-      </ul>
-
-      <h3>20.5 Your Clients Stay Yours</h3>
-      <ul>
-        <li>We do not refer, recommend, or market other coaches to your clients, and we do not steer them away from you.</li>
+        <li>We do not refer, recommend or market other coaches to your clients, and we do not steer them away from you.</li>
         <li>We do not use your client list or your clients' information to solicit your clients for any other coach or coaching service.</li>
       </ul>
 
-      <h3>20.6 Export and Deletion</h3>
+      <h3>5.4 Export and deletion</h3>
       <ul>
         <li>You can remove any item of your Coaching Material from your Coach Method page at any time. Removing it deletes the file and its text from the Services; copies in our backups expire on their normal schedule.</li>
         <li>You can request a copy of all of your Coaching Material at any time by emailing <a href="mailto:support@work.coach">support@work.coach</a>.</li>
         <li>When you delete your account, we delete your Coaching Material.</li>
       </ul>
 
-      <p class="small muted">This Privacy Policy is effective as of November 25, 2025 and supersedes all previous versions.</p>
+      <h2>6. Account, Payment and Usage Information</h2>
+      <ul>
+        <li><strong>Account:</strong> your name, email address, profile photo, job title and company. If you sign in with Google, we receive your name, email address and profile picture from Google.</li>
+        <li><strong>Payment:</strong> our payment processor, Stripe, collects your card details. We receive your plan and billing status, not your full card number.</li>
+        <li><strong>Agreements:</strong> when you agree to our Terms, we record which version you agreed to and when.</li>
+        <li><strong>Usage:</strong> your IP address, device and browser type, and which features you use and when. We use PostHog for product analytics. Analytics events record what you did, such as "analyzed a meeting," not the content of your meetings.</li>
+        <li><strong>Session recordings:</strong> on our website and web app, PostHog may record how you move through the pages, to help us find and fix problems. These recordings hide what you type and the content of your meetings, practice sessions, coaching and feedback. They're kept for 90 days and are available only to our technical team.</li>
+        <li><strong>Error reports:</strong> when the Mac app crashes or hits an error, it sends a technical report to Sentry.</li>
+        <li><strong>Advertising measurement:</strong> when you first sign in to the web app, we tell Google Ads that a sign-up happened, so we can measure our ads. This includes a scrambled (hashed) form of your email address, which Google uses to match the sign-up to an ad you saw. We don't use your meetings or other content for advertising.</li>
+        <li><strong>Email:</strong> if you email us, or reply to an email from Work Coach, we receive and keep your message.</li>
+      </ul>
+
+      <h2>7. How We Use Information</h2>
+      <h3>7.1 What we use it for</h3>
+      <ul>
+        <li>To provide the Services: recording, transcription, analysis, coaching, practice, 360 feedback and sharing with your coach.</li>
+        <li>To fix problems, give support and improve how the Services work for you.</li>
+        <li>To keep the Services secure, prevent abuse and comply with the law.</li>
+        <li>To run your account and billing, and to send you emails and notifications about your account and the Services. With your consent, or with a way to opt out, we may also send news about features.</li>
+        <li>To understand, through usage information and analytics (not your content), how people use Work Coach, so we can improve it.</li>
+      </ul>
+      <h3>7.2 What we never do</h3>
+      <ul>
+        <li>We do not use your meetings, transcripts, recordings, practice sessions, coaching conversations, documents or Coaching Material to train AI models, whether ours or anyone else's. We require our AI providers not to train their models on it.</li>
+        <li>We do not sell your personal information.</li>
+        <li>We do not use your content for advertising, or to build products or services for anyone else.</li>
+        <li>We do not share your information with your employer.</li>
+      </ul>
+
+      <h2>8. Who Can See Your Information</h2>
+      <h3>8.1 You, and the people you choose</h3>
+      <p>Your content is private to you. Others see it only when you share it: with your coach (Section 5), or with an AI assistant you connect (Section 8.4).</p>
+      <h3>8.2 Work Coach staff</h3>
+      <p>Our staff may view your content only when needed to fix a problem, improve how the Services work for you, or keep the Services secure and comply with the law. Only staff who need access for those purposes have it, and everyone at Work Coach with that access is bound by confidentiality obligations. Information we receive from Google is subject to stricter rules (Section 15).</p>
+      <h3>8.3 Service providers</h3>
+      <p>These companies process information on our behalf, only to provide the Services, and are bound by contracts to protect it:</p>
+      <table>
+        <thead><tr><th>Provider</th><th>What they do</th><th>What they receive</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase</td><td>Database, file storage and server functions</td><td>Everything stored in your account</td></tr>
+          <tr><td>Vercel</td><td>Hosts the web app</td><td>Web requests</td></tr>
+          <tr><td>Deepgram, Groq</td><td>Transcription</td><td>Meeting and practice audio</td></tr>
+          <tr><td>Anthropic</td><td>AI analysis, coaching, chat and web search</td><td>Transcripts, your profile and what you ask</td></tr>
+          <tr><td>Google (Gemini)</td><td>Voice and delivery feedback</td><td>Audio clips and practice recordings</td></tr>
+          <tr><td>Typesafe, Baseten</td><td>Live coaching and meeting analysis</td><td>Transcripts</td></tr>
+          <tr><td>LiveKit</td><td>Real-time voice for practice sessions and feedback interviews</td><td>Your voice during the session</td></tr>
+          <tr><td>People Data Labs, EnrichLayer</td><td>Profile research at sign-up</td><td>Your name, email address and employer</td></tr>
+          <tr><td>Stripe</td><td>Payments</td><td>Billing details</td></tr>
+          <tr><td>Resend</td><td>Email</td><td>Email addresses and message content</td></tr>
+          <tr><td>PostHog</td><td>Product analytics and session recordings</td><td>Usage information</td></tr>
+          <tr><td>Sentry</td><td>Error reports from the Mac app</td><td>Technical error details</td></tr>
+          <tr><td>Apple</td><td>Notifications on iPhone</td><td>Notification text</td></tr>
+          <tr><td>Google Ads</td><td>Advertising measurement</td><td>A hashed email address when you sign up</td></tr>
+        </tbody>
+      </table>
+      <h3>8.4 AI assistants and other services you connect</h3>
+      <p>You can connect Work Coach to an AI assistant such as Claude or ChatGPT, so you can ask it about your meetings. When you do, the assistant receives what it asks Work Coach for, and that service's own terms and privacy policy govern what it does with it, including whether it trains AI on it. This policy doesn't cover information once it's in another service. You can disconnect it at any time in Settings.</p>
+      <h3>8.5 Legal requirements</h3>
+      <p>We may disclose information when the law requires it, or to protect the rights, property or safety of our users, the public or Work Coach, and to enforce our Terms. If we are legally compelled to disclose your content, we will tell you first, unless the law forbids it.</p>
+      <h3>8.6 If Work Coach is sold</h3>
+      <p>If Work Coach is involved in a merger, acquisition or sale of its business, your information may transfer to the new owner, who must honor this Privacy Policy.</p>
+
+      <h2>9. How Long We Keep Information</h2>
+      <table>
+        <thead><tr><th>Information</th><th>How long</th></tr></thead>
+        <tbody>
+          <tr><td>Meeting audio on your Mac</td><td>30 days, then deleted automatically</td></tr>
+          <tr><td>Audio sent for transcription and voice feedback</td><td>Not stored by us after processing</td></tr>
+          <tr><td>Audio shared with your coach</td><td>Up to 30 days, or until you stop sharing it</td></tr>
+          <tr><td>360 feedback voice recordings</td><td>Up to 90 days</td></tr>
+          <tr><td>Transcripts, analysis, practice sessions, chats, documents, People pages and Coaching Material</td><td>Until you delete them or your account</td></tr>
+          <tr><td>Session recordings</td><td>90 days</td></tr>
+          <tr><td>Records of your agreement to our Terms, and billing records</td><td>As long as the law or our legitimate business needs require</td></tr>
+          <tr><td>Backups</td><td>Expire on their normal schedule</td></tr>
+        </tbody>
+      </table>
+
+      <h2>10. Your Choices and Rights</h2>
+      <ul>
+        <li><strong>Delete a meeting</strong> at any time. This deletes its transcript and analysis from our servers.</li>
+        <li><strong>Delete your account</strong> by emailing <a href="mailto:support@work.coach">support@work.coach</a>. This deletes your meetings, transcripts, analysis, People pages, files and profile from our servers. Billing records and records of your agreement to our Terms may be kept where the law requires.</li>
+        <li><strong>Get a copy</strong> of your information, or ask us to correct it, by emailing <a href="mailto:support@work.coach">support@work.coach</a>.</li>
+        <li><strong>Disconnect</strong> your calendar or a connected AI assistant in Settings.</li>
+        <li><strong>Opt out</strong> of marketing emails with the unsubscribe link in any of them.</li>
+      </ul>
+      <p>We will acknowledge a request within 30 days and respond fully within 45 days. If we need more time, we will tell you why.</p>
+
+      <h2>11. Sensitive Information</h2>
+      <p>Work Coach is for professional development, and we don't ask for sensitive information such as health conditions, religion or sexual orientation. But meetings are real conversations, and they sometimes touch on these subjects. When they do, that information is in your transcript and is handled like the rest of your content: used only to coach you, never sold, never used for training, and deleted when you delete the meeting.</p>
+      <p><strong>Washington residents:</strong> Work Coach isn't a health service, but meetings may touch on health or well-being. We don't sell any such information, and we will delete it at your request.</p>
+
+      <h2>12. Security</h2>
+      <p>We protect information with encryption in transit and at rest, access controls and authentication, regular security reviews, and confidentiality obligations for everyone at Work Coach. No system is perfectly secure, and we can't guarantee that information will never be accessed without authorization.</p>
+
+      <h2>13. State Privacy Rights</h2>
+      <p>Depending on where you live, including California, you may have the right to know what personal information we collect, use and disclose; to get a copy of it; to correct it; to delete it; and not to be treated differently for using these rights. Sections 1 through 6 describe the categories of information we collect, Section 7 why we use it, and Section 8 who receives it. We do not sell personal information. To make a request, email <a href="mailto:support@work.coach">support@work.coach</a>. We may need to confirm your identity first. You may use an authorized agent.</p>
+
+      <h2>14. International Users</h2>
+      <p>Work Coach is based in the United States, and we process information in the United States. If you use the Services from elsewhere, your information is transferred to the United States, with appropriate safeguards such as standard contractual clauses where they apply.</p>
+      <p>If you are in the European Economic Area or the United Kingdom, we process your information to provide the Services you asked for (contract); for security, fixing problems and improving the Services (legitimate interests); with your consent, for marketing and optional features; and where the law requires. You may also object to processing, ask us to restrict it, and complain to your local data protection authority.</p>
+
+      <h2>15. Google User Data</h2>
+      <p>Work Coach's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. This covers your name, email address and profile picture from Google Sign-In, and your calendar events if you connect Google Calendar.</p>
+      <ul>
+        <li>We use Google user data only to provide and improve the user-facing features described in this policy.</li>
+        <li>We do not use Google user data for advertising, and we do not sell it.</li>
+        <li>We do not use Google user data to develop, improve or train generalized AI or machine learning models.</li>
+        <li>We transfer Google user data only to the service providers in Section 8.3, to provide the Services, or where the law requires.</li>
+        <li>Our staff read Google user data only with your affirmative consent, when needed for security (such as investigating abuse), to comply with the law, or for our internal operations in aggregated and anonymized form.</li>
+      </ul>
+
+      <h2>16. Children</h2>
+      <p>The Services are not for anyone under 18. We do not knowingly collect personal information from anyone under 18, and if we learn we have, we will delete it.</p>
+
+      <h2>17. Automated Feedback</h2>
+      <p>Work Coach's AI produces coaching feedback and suggestions. It doesn't make decisions about you, and its output isn't meant to be the only basis for any decision about anyone's employment. AI output can be wrong; use your own judgment.</p>
+
+      <h2>18. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy. If a change is material, we will email you and show a notice in the Services before it takes effect. The date at the top of this page shows when it was last updated.</p>
+
+      <h2>19. Contact</h2>
+      <p>For questions about privacy or to make a request: <a href="mailto:support@work.coach">support@work.coach</a>.</p>
+      <p>Work Coach, LLC, Massachusetts, United States.</p>
     </div>
   </main>
 
