@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Download Work Coach for Mac or Windows. An AI coach that finds out what's holding you back.">
+<meta name="description" content="Download Work Coach for Mac, Windows or Linux. An AI coach that finds out what's holding you back.">
 <meta name="color-scheme" content="light">
 <title>Download Work Coach</title>
 <link rel="canonical" href="https://work.coach/download">
@@ -16,14 +16,14 @@
 <meta property="og:url" content="https://work.coach/download">
 <meta property="og:site_name" content="Work Coach">
 <meta property="og:title" content="Download Work Coach">
-<meta property="og:description" content="Download Work Coach for Mac or Windows. An AI coach that finds out what's holding you back.">
+<meta property="og:description" content="Download Work Coach for Mac, Windows or Linux. An AI coach that finds out what's holding you back.">
 <meta property="og:image" content="https://work.coach/img/og-image-whistle.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Download Work Coach">
-<meta name="twitter:description" content="Download Work Coach for Mac or Windows. An AI coach that finds out what's holding you back.">
+<meta name="twitter:description" content="Download Work Coach for Mac, Windows or Linux. An AI coach that finds out what's holding you back.">
 <meta name="twitter:image" content="https://work.coach/img/og-image-whistle.png">
 
 <script>
@@ -706,6 +706,7 @@ nav {
   margin-top: 4px;
 }
 .guide-note strong { color: var(--text); font-weight: 600; }
+.guide-note code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; background: var(--surface); padding: 1px 5px; border-radius: 4px; white-space: nowrap; }
 .anim-caption {
   font-size: 13px;
   font-weight: 600;
@@ -1051,6 +1052,52 @@ footer {
     </div>
   </div>
 
+  <!-- ─── LINUX VIEW ─── -->
+  <div id="linux-view" class="download-page" style="display:none;">
+    <h1>Your download is <em>starting</em></h1>
+    <p class="download-subtitle">Work Coach for Linux is one file, an AppImage. Let it run as a program, then open it.</p>
+
+    <div class="redirect-notice">
+      <p><span id="linux-status-text">Your download will begin in <span class="countdown" id="linux-countdown">3</span> seconds.</span> <a href="https://downloads.work.coach/linuxapp/WorkCoach-linux-x64.AppImage" class="manual-link" id="linux-manual-download">Download manually</a></p>
+    </div>
+
+    <div class="install-guide">
+      <div class="guide-phase">
+        <div class="guide-phase-label">On your computer</div>
+        <ol class="guide-steps">
+          <li class="guide-step">
+            <span class="guide-num">1</span>
+            <div class="guide-text">
+              <strong>Open your Downloads folder and find WorkCoach-linux-x64.AppImage.</strong>
+              <span class="guide-note">Move it somewhere it can stay, such as your home folder. Work Coach updates itself in place.</span>
+            </div>
+          </li>
+          <li class="guide-step">
+            <span class="guide-num">2</span>
+            <div class="guide-text">
+              <strong>Let it run as a program.</strong>
+              <span class="guide-note">Right-click the file, choose <strong>Properties</strong>, and turn on <strong>Executable as Program</strong> (or <strong>Allow executing file as program</strong>). In a terminal: <code>chmod +x WorkCoach-linux-x64.AppImage</code></span>
+            </div>
+          </li>
+          <li class="guide-step">
+            <span class="guide-num">3</span>
+            <div class="guide-text">
+              <strong>Double-click it to open Work Coach.</strong>
+              <span class="guide-note">It adds itself to your apps. If nothing opens on Ubuntu, install FUSE once: <code>sudo apt install libfuse2t64</code></span>
+            </div>
+          </li>
+          <li class="guide-step">
+            <span class="guide-num">4</span>
+            <div class="guide-text">
+              <strong>Click Record when your next meeting starts.</strong>
+              <span class="guide-note">Work Coach records through PipeWire or PulseAudio, like any app that uses your microphone.</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
   <div class="dl-pointer" id="dl-pointer" aria-hidden="true">Your download is up here. Click it to open the file.</div>
 
   <!-- ─── MOBILE VIEW ─── -->
@@ -1060,7 +1107,7 @@ footer {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12" y2="18.01" stroke-width="3" stroke-linecap="round"/></svg>
       </div>
       <h2>Work Coach is a desktop app</h2>
-      <p>It runs on your Mac or Windows computer during meetings. Drop your email and we'll send you a download link for when you're back at your computer.</p>
+      <p>It runs on your Mac, Windows or Linux computer during meetings. Drop your email and we'll send you a download link for when you're back at your computer.</p>
       <form class="email-form" id="mobile-form" onsubmit="return false;">
         <input type="email" placeholder="you@example.com" required>
         <button type="submit">Send me the link</button>
@@ -1090,10 +1137,12 @@ footer {
   var isMobile = /iPhone|iPad|iPod|Android|webOS|BlackBerry|IEMobile|Opera Mini/i.test(ua);
   var isMac = /Macintosh|Mac OS X/i.test(ua);
   var isWindows = /Windows/i.test(ua);
+  // Android is caught as mobile; ChromeOS reports Linux too but runs no desktop app.
+  var isLinux = !isMobile && !isMac && !isWindows && /Linux|X11/i.test(ua) && !/CrOS/.test(ua);
 
   console.log('[WorkCoach] UA:', ua);
   console.log('[WorkCoach] platform:', navigator.platform);
-  console.log('[WorkCoach] isMobile:', isMobile, 'isMac:', isMac, 'isWindows:', isWindows);
+  console.log('[WorkCoach] isMobile:', isMobile, 'isMac:', isMac, 'isWindows:', isWindows, 'isLinux:', isLinux);
 
   // ─── Browser detection (for browser-specific step 1) ───
   var browser = /Edg\//.test(ua) ? 'edge'
@@ -1442,11 +1491,11 @@ footer {
   }
 
   // After the download fires: point at the browser's downloads button and update the status line
-  function onDownloadStarted(statusId) {
+  function onDownloadStarted(statusId, noPointer) {
     var status = document.getElementById(statusId);
     if (status) status.textContent = 'Download started. Now follow the steps below.';
     var pointer = document.getElementById('dl-pointer');
-    if (pointer && browser !== 'other') {
+    if (pointer && browser !== 'other' && !noPointer) {
       pointer.classList.add('visible');
       setTimeout(function() { pointer.classList.remove('visible'); }, 15000);
     }
@@ -1462,6 +1511,11 @@ footer {
     posthog.capture('download_page_viewed', { platform: 'windows' });
     setBrowserStep('windows', 'win-browser-step');
     startWindowsFlow();
+  } else if (isLinux) {
+    console.log('[WorkCoach] Showing: linux-view');
+    document.getElementById('linux-view').style.display = 'flex';
+    posthog.capture('download_page_viewed', { platform: 'linux' });
+    startLinuxFlow();
   } else {
     console.log('[WorkCoach] Showing: mac-view');
     document.getElementById('mac-view').style.display = 'flex';
@@ -1540,6 +1594,31 @@ footer {
       posthog.capture('download_manual_click', { platform: 'windows' });
       goToDownload(this.href);
       onDownloadStarted('win-status-text');
+    });
+  }
+
+  // ─── Linux download (no animation: desktops differ too much to draw one) ───
+  function startLinuxFlow() {
+    var DOWNLOAD_URL = 'https://downloads.work.coach/linuxapp/WorkCoach-linux-x64.AppImage';
+    var countdown = 3;
+    var countdownEl = document.getElementById('linux-countdown');
+
+    var timer = setInterval(function() {
+      countdown--;
+      if (countdownEl) countdownEl.textContent = countdown;
+      if (countdown <= 0) {
+        clearInterval(timer);
+        goToDownload(DOWNLOAD_URL);
+        onDownloadStarted('linux-status-text', true);
+      }
+    }, 1000);
+
+    document.getElementById('linux-manual-download').addEventListener('click', function(e) {
+      e.preventDefault();
+      clearInterval(timer);
+      posthog.capture('download_manual_click', { platform: 'linux' });
+      goToDownload(this.href);
+      onDownloadStarted('linux-status-text', true);
     });
   }
 })();
